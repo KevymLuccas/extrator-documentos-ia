@@ -1,0 +1,25 @@
+# Ambiente
+.venv/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Saídas locais (podem conter dados de documentos reais)
+resultado*.json
+resumo_extracao.csv
+documentos/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

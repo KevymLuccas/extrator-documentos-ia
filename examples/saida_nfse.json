@@ -1,0 +1,21 @@
+{
+  "arquivo": "nota_exemplo.pdf",
+  "tipo": "nfse",
+  "modelo": "claude-sonnet-5-5",
+  "dados": {
+    "numero": "2026000123",
+    "data_emissao": "2026-11-05",
+    "prestador": {
+      "nome": "Empresa Exemplo LTDA",
+      "cnpj": "11.222.333/0001-81"
+    },
+    "tomador": {
+      "nome": "Cliente Ficticio Comercio ME",
+      "cnpj_cpf": "12.345.678/0001-95"
+    },
+    "descricao_servico": "Desenvolvimento de software sob demanda - novembro/2026",
+    "valor_servicos": "2500.00",
+    "iss_retido": "125.00",
+    "valor_liquido": "2375.00"
+  }
+}

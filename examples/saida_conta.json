@@ -1,0 +1,16 @@
+{
+  "arquivo": "conta_luz_exemplo.pdf",
+  "tipo": "conta",
+  "modelo": "claude-sonnet-5-5",
+  "dados": {
+    "fornecedor": "Energia Exemplo S.A.",
+    "tipo": "energia",
+    "referencia_mes": "2026-11",
+    "vencimento": "2026-12-10",
+    "valor_total": "318.47",
+    "consumo": {
+      "quantidade": "412",
+      "unidade": "kWh"
+    }
+  }
+}

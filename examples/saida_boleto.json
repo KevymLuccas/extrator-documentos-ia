@@ -1,0 +1,13 @@
+{
+  "arquivo": "boleto_exemplo.pdf",
+  "tipo": "boleto",
+  "modelo": "claude-sonnet-5-5",
+  "dados": {
+    "beneficiario": "Empresa Exemplo LTDA",
+    "cnpj_beneficiario": "11.222.333/0001-81",
+    "linha_digitavel": "00190000090012345678290123456783112340000150000",
+    "vencimento": "2026-12-20",
+    "valor": "1500.00",
+    "pagador": "Fulano de Tal"
+  }
+}
