@@ -6,6 +6,8 @@ Python 3.11+ · Claude (Anthropic) · Pydantic v2 · FastAPI · Licença MIT
 
 Serviço em Python que lê **notas fiscais de serviço (NFS-e), boletos e contas de consumo** (PDF ou foto) e devolve os dados em **JSON estruturado e validado**, usando a API do Claude (Anthropic) e Pydantic. Pode ser usado pela **linha de comando** ou por uma **API HTTP** (FastAPI).
 
+<p align="center"><img src="docs/terminal.png" alt="extrator-documentos-ia rodando no terminal" width="90%"></p>
+
 ## O problema
 
 Em escritórios, financeiros e pequenas empresas, alguém passa horas **digitando na mão** o número da nota, o CNPJ do prestador, a linha digitável do boleto, o vencimento e o valor da conta de luz. É um trabalho repetitivo, lento e sujeito a erro de digitação, que só aparece quando o pagamento ou a conciliação dá errado.
