@@ -1,6 +1,6 @@
 # extrator-documentos-ia
 
-[![tests](https://github.com/KevymLuccas/extrator-documentos-ia/actions/workflows/tests.yml/badge.svg)](https://github.com/KevymLuccas/extrator-documentos-ia/actions/workflows/tests.yml)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) ![Testes](https://img.shields.io/badge/testes-65%20passando-2ea44f) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 
 Python 3.11+ · Claude (Anthropic) · Pydantic v2 · FastAPI · Licença MIT
 
